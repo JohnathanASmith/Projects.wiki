@@ -1,4 +1,4 @@
-## Location for wiki of projects
+## PawPals Wiki
   * [[ PawPals | PawPals]]
 
 
