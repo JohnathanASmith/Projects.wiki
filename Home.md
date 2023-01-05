@@ -1,4 +1,3 @@
-## PawPals Wiki
-  * [[ PawPals | PawPals]]
+
 
 
